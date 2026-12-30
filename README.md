@@ -14,6 +14,7 @@
 ## 💻 Environment
 [![openSUSE](https://img.shields.io/badge/openSUSE-73BA25?style=flat&logo=opensuse&logoColor=FFFFFF&labelColor=73BA25)](https://www.opensuse.org/)
 [![Arch Linux](https://img.shields.io/badge/Arch%20Linux-008BFF?style=flat&logo=arch-linux&logoColor=FFFFFF&labelColor=008BFF)](https://archlinux.org)
+[![Debian](https://img.shields.io/badge/Debian-D70A53?style=flat&logo=debian&logoColor=FFFFFF&labelColor=D70A53)](https://www.debian.org/)
 [![Windows](https://img.shields.io/badge/Windows-00BBFF?style=flat&logo=Windows&logoColor=FFFFFF&labelColor=00BBFF)](https://www.microsoft.com/windows)
 [![Android](https://img.shields.io/badge/Android-00C000?style=flat&logo=android&logoColor=FFFFFF&labelColor=00C000)](https://www.android.com/)
 
